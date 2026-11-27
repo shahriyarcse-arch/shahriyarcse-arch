@@ -1,59 +1,85 @@
-# Hi, I'm Shamim Shahriyar
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:06b6d4&height=210&section=header&text=Shamim%20Shahriyar&fontSize=44&fontColor=f8fafc&fontAlignY=38&desc=Backend%20%E2%80%A2%20DevOps%20%E2%80%A2%20Full-Stack%20Engineer&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="Shamim Shahriyar Header" />
 
-Backend & DevOps-focused developer building reliable APIs, containerized services, and automated CI/CD pipelines. I enjoy working across Node.js, MongoDB, Docker, and GitHub Actions, with hands-on experience in full-stack web apps and automated QA testing.
+  <a href="https://github.com/shahriyarcse-arch">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=Building+Production+Node.js+%26+MongoDB+Backends;Containerizing+Stacks+with+Docker+%26+Compose;Automating+Tests+%26+Deployments+via+GitHub+Actions;Shipping+Full-Stack+Web+Apps+%26+QA+Automation" alt="Typing SVG" />
+  </a>
+
+  <br />
+
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shamimshahriyar/)
+  [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shamimshahriyar.cse@gmail.com)
+  [![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@shamimshahriyar.cse)
+  [![Profile Views](https://komarev.com/ghpvc/?username=shahriyarcse-arch&style=for-the-badge&color=0ea5e9)](https://github.com/shahriyarcse-arch)
+</div>
+
+---
+
+### Engineering Focus
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>Backend &amp; Security</h4>
+      <ul>
+        <li>REST APIs with <strong>Node.js (Express)</strong> &amp; <strong>Python</strong></li>
+        <li>JWT session rotation, reuse detection &amp; RBAC</li>
+        <li><strong>MongoDB</strong> &amp; <strong>PostgreSQL</strong> schema design &amp; indexing</li>
+        <li>Input validation (<code>Zod</code>), rate limiting &amp; structured logging</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h4>DevOps &amp; Quality</h4>
+      <ul>
+        <li>Multi-service containerization with <strong>Docker &amp; Compose</strong></li>
+        <li><strong>GitHub Actions</strong> CI/CD pipelines &amp; GHCR publishing</li>
+        <li>E2E &amp; API test automation (<strong>Playwright</strong>, <strong>Selenium</strong>, <strong>Postman</strong>)</li>
+        <li>Cloud deployment workflows on <strong>AWS</strong>, <strong>Vercel</strong> &amp; <strong>Nginx</strong></li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ### Featured Projects
 
-| Project | Focus | Stack |
+| Project | Highlights | Stack |
 | :--- | :--- | :--- |
-| [**express-jwt-session-otp-auth**](https://github.com/shahriyarcse-arch/express-jwt-session-otp-auth) | Production Auth API with JWT rotation, OTP verification & CI/CD | Node.js, Express 5, MongoDB, Docker, GitHub Actions |
-| [**BD-FireOps (NASA Space Apps)**](https://github.com/shahriyarcse-arch/BD_FireOps---Nasa-Space-Apps-Challange) | Real-time & 20-year MODIS/VIIRS fire hotspot monitoring | Python, Data Analysis, Dashboard |
-| [**E-Commerce QA Testing Suite**](https://github.com/shahriyarcse-arch/E-Commerce-Booking-QA-Testing-Suite-Manual-API-UI-Automation-) | Manual test plans, Postman API tests & Selenium UI automation | Python, Selenium, Postman |
-| [**Lamim**](https://github.com/shahriyarcse-arch/Lamim-) | Offline-first PWA daily companion with local IndexedDB sync | JavaScript, PWA, Playwright |
-| [**La Miette Brownie**](https://github.com/shahriyarcse-arch/La-Miette-Brownie) | Full-stack e-commerce storefront with Redis caching | Next.js, TypeScript, Prisma, Upstash Redis |
-| [**Eventure**](https://github.com/shahriyarcse-arch/Eventure) | Full-stack event discovery & ticket booking platform | React, Vite, Tailwind CSS, Express, MongoDB |
+| [**express-jwt-session-otp-auth**](https://github.com/shahriyarcse-arch/express-jwt-session-otp-auth) | Hardened auth API with dual-secret JWT rotation, OTP TTL, Docker Compose &amp; GHCR CI/CD | `Node.js` `Express 5` `MongoDB` `Docker` `GitHub Actions` |
+| [**BD-FireOps (NASA Space Apps)**](https://github.com/shahriyarcse-arch/BD_FireOps---Nasa-Space-Apps-Challange) | Real-time &amp; 20-year MODIS/VIIRS satellite fire hotspot monitoring for Chittagong Hill Tracts | `Python` `Data Analysis` `Dashboard` |
+| [**E-Commerce QA Testing Suite**](https://github.com/shahriyarcse-arch/E-Commerce-Booking-QA-Testing-Suite-Manual-API-UI-Automation-) | End-to-end QA suite covering manual test plans, Postman API tests &amp; Selenium automation | `Python` `Selenium` `Postman` |
+| [**Lamim**](https://github.com/shahriyarcse-arch/Lamim-) | Offline-first PWA daily companion with 100% local IndexedDB storage &amp; 48 Playwright tests | `JavaScript` `PWA` `Playwright` |
+| [**La Miette Brownie**](https://github.com/shahriyarcse-arch/La-Miette-Brownie) | Full-stack artisan bakery storefront with Prisma ORM, Upstash Redis &amp; Framer Motion | `Next.js` `TypeScript` `Prisma` `Redis` |
+| [**Eventure**](https://github.com/shahriyarcse-arch/Eventure) | Full-stack MERN event discovery and ticket booking platform | `React` `Vite` `Tailwind` `Express` `MongoDB` |
 
 ---
 
 ### Tech Stack
 
-**Backend & Databases**  
-![NodeJS](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Postgres](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-
-**DevOps & Infrastructure**  
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
-
-**Frontend & Testing**  
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,python,ts,js,react,nextjs,tailwind,mongodb,postgres,redis,prisma,docker,githubactions,aws,nginx,jenkins,playwright,selenium,postman,git,linux" alt="Tech Stack Icons" />
+</div>
 
 ---
 
-### Connect
+### Contribution Activity
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shamimshahriyar/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:shamimshahriyar.cse@gmail.com)
-[![Medium](https://img.shields.io/badge/Medium-12100E?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@shamimshahriyar.cse)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/YourShahriyar)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/yourshahriyar/)
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shahriyarcse-arch/shahriyarcse-arch/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shahriyarcse-arch/shahriyarcse-arch/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/shahriyarcse-arch/shahriyarcse-arch/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</div>
 
----
+<div align="center">
+  <img src="https://github-readme-stats.shion.dev/api?username=shahriyarcse-arch&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=shahriyarcse-arch&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact" height="165" alt="Top Languages" />
+</div>
 
-### GitHub Stats
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shahriyarcse-arch&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity Graph" />
+</div>
 
-![GitHub Stats](https://github-readme-stats.shion.dev/api?username=shahriyarcse-arch&theme=dracula&hide_border=true&include_all_commits=true&count_private=true)
-![Top Languages](https://github-readme-stats.shion.dev/api/top-langs/?username=shahriyarcse-arch&theme=dracula&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:06b6d4&height=100&section=footer" width="100%" alt="Footer Wave" />
