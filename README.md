@@ -58,7 +58,7 @@
 ### Tech Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,python,ts,js,react,nextjs,tailwind,mongodb,postgres,redis,prisma,docker,githubactions,aws,nginx,jenkins,playwright,selenium,postman,git,linux" alt="Tech Stack Icons" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,python,ts,js,react,nextjs,tailwind,mongodb,postgres,redis,prisma,docker,githubactions,aws,nginx,jenkins,selenium,postman,git,linux" alt="Tech Stack Icons" />
 </div>
 
 ---
@@ -79,7 +79,7 @@
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shahriyarcse-arch&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity Graph" />
+  <img src="https://streak-stats.demolab.com/?user=shahriyarcse-arch&theme=tokyonight&hide_border=true" alt="GitHub Streak Stats" />
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:06b6d4&height=100&section=footer" width="100%" alt="Footer Wave" />
