@@ -1,21 +1,59 @@
-# 💫 About Me:
-<br># About Me<br><br>Hey! I'm a backend-focused developer exploring AI-driven full-stack development. I enjoy building things, exploring new technologies, and understanding how different parts of software work together. Currently, I'm expanding my skills in Cloud, DevOps, and Agentic AI while working on projects that help me grow as a developer.<br><br>---<br><br>### What I'm Up To<br><br>- Working on backend applications and exploring AI-powered projects.<br>- Looking to collaborate on interesting open-source projects.<br>- Always open to connecting with developers, sharing ideas, and learning together.<br><br>### Currently Learning<br><br>- **Agentic AI:** LangChain, LangGraph, MCP<br>- **Cloud & DevOps:** AWS, Kubernetes, Jenkins, Terraform, Grafana<br>- **Full-Stack Development:** React, Next.js, and AI-assisted development<br><br>### Tech I Work With<br><br>- **Backend:** Node.js, Express.js, REST APIs<br>- **Frontend:** React, Next.js<br>- **Tools & Infrastructure:** Git, GitHub, Docker, CI/CD<br><br>### Let's Connect<br><br>Always interested in discussing backend development, AI-powered applications, open-source projects, and new ideas in software engineering.<br><br>---<br>
+# Hi, I'm Shamim Shahriyar
 
-
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/YourShahriyar) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/yourshahriyar/?hl=bn) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/shamimshahriyar/) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@https://medium.com/@shamimshahriyar.cse) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/https://www.pinterest.com/shamimshahriyarcse/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shamimshahriyar.cse@gmail.com) 
-
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=plastic&logo=amazon-aws&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=plastic&logo=vercel&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=plastic&logo=firebase) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=plastic&logo=netlify&logoColor=#00C7B7) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=plastic&logo=express&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=plastic&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=plastic&logo=jenkins&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=plastic&logo=nginx&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=plastic&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=plastic&logo=mongodb&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=plastic&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=plastic&logo=githubactions&logoColor=white) ![Playwright](https://img.shields.io/badge/-playwright-%232EAD33?style=plastic&logo=playwright&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=plastic&logo=selenium&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=plastic&logo=docker&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=plastic&logo=postman&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=shahriyarcse-arch&theme=dracula&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=shahriyarcse-arch&theme=dracula&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=shahriyarcse-arch&theme=dracula&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=shahriyarcse-arch&limit=5&theme=transparent&combine_all_yearly_contributions=true)
+Backend & DevOps-focused developer building reliable APIs, containerized services, and automated CI/CD pipelines. I enjoy working across Node.js, MongoDB, Docker, and GitHub Actions, with hands-on experience in full-stack web apps and automated QA testing.
 
 ---
-[![](https://komarev.com/ghpvc/?username=shahriyarcse-arch&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### Featured Projects
+
+| Project | Focus | Stack |
+| :--- | :--- | :--- |
+| [**express-jwt-session-otp-auth**](https://github.com/shahriyarcse-arch/express-jwt-session-otp-auth) | Production Auth API with JWT rotation, OTP verification & CI/CD | Node.js, Express 5, MongoDB, Docker, GitHub Actions |
+| [**BD-FireOps (NASA Space Apps)**](https://github.com/shahriyarcse-arch/BD_FireOps---Nasa-Space-Apps-Challange) | Real-time & 20-year MODIS/VIIRS fire hotspot monitoring | Python, Data Analysis, Dashboard |
+| [**E-Commerce QA Testing Suite**](https://github.com/shahriyarcse-arch/E-Commerce-Booking-QA-Testing-Suite-Manual-API-UI-Automation-) | Manual test plans, Postman API tests & Selenium UI automation | Python, Selenium, Postman |
+| [**Lamim**](https://github.com/shahriyarcse-arch/Lamim-) | Offline-first PWA daily companion with local IndexedDB sync | JavaScript, PWA, Playwright |
+| [**La Miette Brownie**](https://github.com/shahriyarcse-arch/La-Miette-Brownie) | Full-stack e-commerce storefront with Redis caching | Next.js, TypeScript, Prisma, Upstash Redis |
+| [**Eventure**](https://github.com/shahriyarcse-arch/Eventure) | Full-stack event discovery & ticket booking platform | React, Vite, Tailwind CSS, Express, MongoDB |
+
+---
+
+### Tech Stack
+
+**Backend & Databases**  
+![NodeJS](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Postgres](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+
+**DevOps & Infrastructure**  
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+
+**Frontend & Testing**  
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+
+---
+
+### Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shamimshahriyar/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:shamimshahriyar.cse@gmail.com)
+[![Medium](https://img.shields.io/badge/Medium-12100E?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@shamimshahriyar.cse)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/YourShahriyar)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/yourshahriyar/)
+
+---
+
+### GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.shion.dev/api?username=shahriyarcse-arch&theme=dracula&hide_border=true&include_all_commits=true&count_private=true)
+![Top Languages](https://github-readme-stats.shion.dev/api/top-langs/?username=shahriyarcse-arch&theme=dracula&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
